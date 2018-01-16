@@ -1,5 +1,3 @@
-# Linear Regression
-
 ### Methods
 | Method | Description |
 |----|----|
