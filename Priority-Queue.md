@@ -18,6 +18,8 @@ new PriorityQueue(comparison = null)
 ### Examples
 
 ```javascript
+var { PriorityQueue} = require('noobjs').Collections;
+
 var p = new PriorityQueue();
 p.push(7);
 p.push(6);
@@ -29,6 +31,8 @@ console.log(p.pop(), p.pop(), p.pop());
 A user-provided comparison function can also be provided.
 
 ```javascript
+var { PriorityQueue} = require('noobjs').Collections;
+
 var p = new PriorityQueue( (a, b) => a.math + a.physic > b.math + b.physic );
 
 p.push({ id: 1, math:90, physic:10 });
