@@ -37,6 +37,8 @@ LinearAlgebra.mat_transpose(a);
 ```
 - `a` is matrix representing using 2d array
 
+#### Examples
+
 ```javascript
 LinearAlgebra.mat_transpose([ [1, 2], [3, 4] ]);
 // [[1, 3], [2, 4]]
