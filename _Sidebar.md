@@ -8,3 +8,6 @@
 ## Machine Learning
 * [[Linear Regression]]
 * [[Nearest Neighbors Classifier]]
+
+## Math
+* [[Linear Algebra]]
