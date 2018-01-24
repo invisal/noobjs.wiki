@@ -19,5 +19,18 @@ c = a.multiply(b);
 |----|----|
 | `a.add(b)` | Returns a + b. |
 | `a.multiply(b)` | Returns a * b |
-| `a.subtract(b)` | Return a - b (not yet implemented) |
+| `a.subtract(b)` | Return a - b |
 | `a.divide(b)` | Returns a / b (not yet implemented |
+
+### Examples
+Calculate factorial
+
+```javascript
+let a = new BigNumber('1');
+for(let i = 2; i <= 30; i++) {
+   a = a.multiply(i);
+}
+
+console.log(a.toString());
+// 265252859812191058636308480000000
+```
