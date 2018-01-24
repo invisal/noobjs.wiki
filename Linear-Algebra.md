@@ -15,7 +15,7 @@ LinearAlgebra.mat_multiply([ [1, 2], [3, 4] ], [ [4,  5], [6, 7] ]);
 ## Matrix Inverse
 Find inverse of a matrix using Gaussian Elimination
 ```javascript
-LinearAlgebra.mat_multiply(a);
+LinearAlgebra.mat_inverse(a);
 ```
 - `a` is matrix representing using 2d array
 
