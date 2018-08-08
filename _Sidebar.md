@@ -5,6 +5,10 @@
 * [[Stack and Queue]]
 * [[Priority Queue]]
 
+### Graph
+* [[Graph]]
+* [[Graph Coloring]]
+
 ## Machine Learning
 * [[Linear Regression]]
 * [[Nearest Neighbors Classifier]]
