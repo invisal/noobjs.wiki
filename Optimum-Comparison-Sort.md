@@ -1,1 +1,0 @@
-![](https://invisal.com/images/binary-comparison-tree.png)
