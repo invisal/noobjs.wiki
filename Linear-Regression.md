@@ -8,7 +8,7 @@
 ### Examples
 
 ```javascript
-var { LinearRegression } = require('noobjs').ML;
+var { LinearRegression } = noobjs;
 
 var x = [ 
     [0.17], [2.47], [1.73], [4.43], [4.51], 
