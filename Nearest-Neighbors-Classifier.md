@@ -11,6 +11,8 @@ The principle behind nearest neighbor methods is to find a predefined number of 
 ### Examples
 
 ```javascript
+var { KNeighborsClassifier } = noobjs;
+
 var x = [
     [-0.16101400,  1.19844806],
     [ 0.12747628,  0.41113268],
@@ -36,7 +38,7 @@ var x = [
 
 var y = [ 1, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0 ];
 
-var knn = new ML.KNeighborsClassifier({ neighbors: 3 });
+var knn = new KNeighborsClassifier({ neighbors: 3 });
 knn.fit(x, y);
 
 console.log(knn.predict([ [0, 2] ])) 
