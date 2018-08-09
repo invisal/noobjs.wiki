@@ -1,7 +1,7 @@
 ## About NodeJS
 - [[Home]]
 
-### Graph
+## Graph
 * [[Graph]]
 * [[Graph Coloring]]
 
