@@ -1,7 +1,7 @@
 NoobJS BigNumber is an arbitrary-precision base 10,000,000 floating point number implementation.
 
 ```javascript
-var { BigNumber } = require('noobjs').Numbers;
+var { BigNumber } = noobjs;
 
 var a = new BigNumber('23215463462232348954643.2313543657324234');
 var b = new BigNumber('998634346.47722354457887845');
