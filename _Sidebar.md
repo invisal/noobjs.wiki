@@ -1,10 +1,6 @@
 ## About NodeJS
 - [[Home]]
 
-## Collections
-* [[Stack and Queue]]
-* [[Priority Queue]]
-
 ### Graph
 * [[Graph]]
 * [[Graph Coloring]]
@@ -16,3 +12,7 @@
 ## Math
 * [[Big Number]]
 * [[Linear Algebra]]
+
+## Collections
+* [[Stack and Queue]]
+* [[Priority Queue]]
