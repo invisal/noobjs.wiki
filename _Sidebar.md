@@ -14,5 +14,6 @@
 * [[Linear Algebra]]
 
 ## Collections
+* [[Disjoint Set]]
 * [[Stack and Queue]]
 * [[Priority Queue]]
