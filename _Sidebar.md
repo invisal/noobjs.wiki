@@ -4,10 +4,12 @@
 ## Graph
 * [[Graph]]
 * [[Graph Coloring]]
+* [[Minimum Spanning Tree]]
 
 ## Machine Learning
 * [[Linear Regression]]
 * [[Nearest Neighbors Classifier]]
+* [[KMean Clustering]]
 
 ## Math
 * [[Big Number]]
@@ -17,3 +19,7 @@
 * [[Disjoint Set]]
 * [[Stack and Queue]]
 * [[Priority Queue]]
+
+## Other
+* [[Shuffle]]
+* [[QuickSelect]]
