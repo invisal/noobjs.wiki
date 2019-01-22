@@ -20,6 +20,9 @@
 * [[Stack and Queue]]
 * [[Priority Queue]]
 
+## Tree
+* [[Ball Tree]]
+
 ## Other
 * [[Shuffle]]
 * [[QuickSelect]]
