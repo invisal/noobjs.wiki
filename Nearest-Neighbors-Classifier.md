@@ -1,5 +1,11 @@
 The principle behind nearest neighbor methods is to find a predefined number of training samples closest in distance to the new point, and predict the label from these.
 
+### Construction
+| Fields | Description |
+|----|----|
+| neighbors | Number of nearest neighbor that are used for classify the data point |
+| algorithm | Algorithm that is used for searching for nearest point. Support two algorithms: `brute` or `ball` (Ball Tree) |
+
 ### Methods
 
 | Method | Description |
@@ -38,7 +44,11 @@ var x = [
 
 var y = [ 1, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0 ];
 
-var knn = new KNeighborsClassifier({ neighbors: 3 });
+var knn = new KNeighborsClassifier({
+  neighbors: 3,
+  algorithm: "ball",
+});
+
 knn.fit(x, y);
 
 console.log(knn.predict([ [0, 2] ])) 
