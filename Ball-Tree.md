@@ -17,21 +17,24 @@
 const { BallTree } = noobjs;
 
 let x = [
-  [1, 2, 1],
-  [2, 3, 1],
-  [3, 7, 0],
-  [2, 4, 0],
-  [3, 0, 1],
-  [6, 5, 1],
+  [1, 2, { name: "Phnom Penh" }],
+  [2, 3, { name: "Siem Reap" }],
+  [3, 7, { name: "New York" }],
+  [2, 4, { name: "Bangkok" }],
+  [3, 0, { name: "London" }],
+  [6, 5, { name: "Tokyo" }],
 ];
 
+// Setting dimension to 2 to ignore the 3rd dimension
+// since it is just an associated data, not an actual
+// dimension.
 const tree = new BallTree({
   points: x,
-  dimension: 2,  // ignore the 3rd dimension
+  dimension: 2,
   leaf_size: 8,
 })
 
 tree.get([1, 1], 3);
-// [ { distance: 2.23606797749979, point: [ 3, 0, 1 ] },
-//   { distance: 1,                point: [ 1, 2, 1 ] },
-//   { distance: 2.23606797749979, point: [ 2, 3, 1 ] },
+// [ { distance: 2.23606797749979, point: [ 3, 0, { name: "London"     } ] },
+//   { distance: 1,                point: [ 1, 2, { name: "Phnom Penh" } ] },
+//   { distance: 2.23606797749979, point: [ 2, 3, { name: "Siem Reap"  } ] },
