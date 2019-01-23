@@ -1,3 +1,22 @@
+### Parameters
+
+| Parameters | Description |
+|----|----|
+| n_clusters | The number of clusters to form as well as the number of centroids to generate. |
+| init | Method for initialization. `random` choose k observations (rows) at random from data for the initial centroids |
+| n_init | Number of time the k-means algorithm will be run with different centroid seeds. The final results will be the best output of n_init consecutive runs in terms of inertia. |
+| max_iter | Maximum number of iterations of the k-means algorithm for a single run. |
+| tol | Relative tolerance with regards to inertia to declare convergence |
+| random_state | Determines random number generation for centroid initialization. Use an int to make the randomness deterministic. |
+
+### Methods
+
+| Method | Description |
+|----|----|
+| `fit(x)` | Compute k-means clustering. |
+| `predict(x)` | Predict the closest cluster each sample in X belongs to. |
+| `centers` | Get center of the clusters |
+
 ### Example
 
 ```javascript
@@ -44,6 +63,7 @@ const k = new KMean({
   max_iter: 100,
 });
 
+console.log(k.centers);
 // [ [ 0.64995141 -1.42073862  2.42987667]
 //   [ 1.12241647  4.60888403  2.65673504]
 //   [-1.08519373  8.1851057   9.10497615] ]
