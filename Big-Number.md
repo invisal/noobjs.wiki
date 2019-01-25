@@ -34,3 +34,8 @@ for(let i = 2; i <= 30; i++) {
 console.log(a.toString());
 // 265252859812191058636308480000000
 ```
+
+----
+**Notes**
+- [Art of Computer Programming, Volume 2: Seminumerical Algorithms](https://www.amazon.com/Art-Computer-Programming-Seminumerical-Algorithms/dp/0201896842)
+- [Yaffle Big Integer Implementation](https://github.com/Yaffle/BigInteger) - Small and fast implementation of Big Integer in Javascript
